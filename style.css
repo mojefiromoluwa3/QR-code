@@ -5,68 +5,97 @@
 }
 
 body {
-    width: 100%;
-    background-color: rgb(223, 237, 249);
-    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
     display: flex;
-    align-items: center;
     justify-content: center;
-    flex-direction: column;
-}
+    align-items: center;
+    background-color: hsl(212, 45%, 89%);
+    font-family: "Outfit", sans-serif;
 }
 
 .container {
-    width: 30%;
-    height: auto;
-    background-color: white;
-    border-radius: 15px;
-    margin: 40px auto;
-    padding: 10px;
-   
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 
-.container img {
-    width: 350px;
-    height: 300px;
+}
+
+.card {
+    width: 320px;
+    padding: 16px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 16px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.qrimg {
+    width: 100%;
     border-radius: 10px;
-    margin-bottom: 25px;
+    overflow: hidden;
+
+
 }
 
-.container h2 {
-    width: 90%;
-    margin-bottom: 25px;
-    text-align: center;
+.qrimg img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
 }
 
-.container p {
-    width: 78%;
-    margin-bottom: 25px;
-    text-align: center;
+.content {
+    padding: 24px 8px 24px;
 }
 
-@media (max-width: 768px) {
+.content h2 {
+    color: hsl(218, 44%, 22%);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 16px;
+    /* width: 94%; */
+}
+
+.content p {
+    color: hsl(216, 15%, 48%);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 0 4px;
+    /* width: 90%;
+    text-align: center; */
+}
+@media (max-width: 480px) {
 
     body {
-        width: 100%;
-        padding: 20px;
-        min-height: 100vh;
+        align-items: center;
     }
 
     .container {
-        width: 70%;
+        padding: 16px;
     }
 
-    .container img {
-        width: 280px;
-        height: 270px;
+    .card {
+        width: 100%;
+        max-width: 320px;
+
+        border-radius: 16px;
     }
 
-    .container h2 {
-        font-size: 20px;
+    .content {
+        padding: 24px 8px 25px;
     }
 
-    .container p {
-        font-size: 13px;
+    .content h1 {
+        font-size: 22px;
     }
 
-
+    .content p {
+        font-size: 15px;
+    }
+}
 }
